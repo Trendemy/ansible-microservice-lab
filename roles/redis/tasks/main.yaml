@@ -1,0 +1,13 @@
+---
+- name: Deploy Redis container
+  community.docker.docker_container:
+    name: redis
+    image: redis:latest
+    state: started
+    restart_policy: always
+    published_ports:
+      - 6379:6379
+    env:
+      REDIS_PASSWORD: "{{ redis_password }}"
+  when: redis_enabled | bool
+  become: true

@@ -1,0 +1,10 @@
+---
+- name: Microservice_lab
+  hosts: app_servers
+  become: true
+  vars_files:
+    - vault/secrets.yaml
+  roles:
+    - docker
+    # - redis
+    - flask_app

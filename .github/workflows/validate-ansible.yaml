@@ -1,0 +1,23 @@
+---
+name: Ansible CI
+true: push
+
+jobs:
+  validate-ansible:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install Ansible
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ansible ansible-lint
+
+      - name: Validate Ansible playbook
+        run: |
+          ansible-playbook site.yaml --syntax-check
+
+      - name: Lint Ansible playbook
+        run: |-
+          ansible-lint site.yaml

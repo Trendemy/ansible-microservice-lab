@@ -1,0 +1,9 @@
+---
+redis_enabled: true
+flask_port: 5001
+ansible_user: vagrant
+redis_host: redis
+db_host: db
+db_name: labdb
+db_user: postgres
+# flask_enabled: abchashgr

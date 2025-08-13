@@ -1,0 +1,1 @@
+{"dependencies":[["rake",[">= 0"]],["virtualbox_WSL2",["= 0.1.3"]]],"checksum":"d6b02ee87b8bc8180bd47f05e0d6acc3cbc346fbb1313e719695ebe53b28ab70","vagrant_version":"2.4.6"}
